@@ -297,4 +297,9 @@ terminalBody.addEventListener('click', function() {
     terminalInput.focus();
 });
 
+window.addEventListener("load", () => {
+    window.scrollTo(0, 0);
+});
+
+
 console.log('Portfolio Pedro Romero - Cargado correctamente ✨');
